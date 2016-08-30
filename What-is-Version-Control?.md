@@ -1,5 +1,3 @@
-# What is Version Control?  
-   
 Writing code is a messy affair. There's a lot of trial-and-error. Sometimes introducing a new line of code can completely break your application! 
 
 Though the traditional `ctrl+z`-ing is still a thing...you really can't do it if you have multiple files and/or don't know how much to remove to bring your code back to it's last working state.
