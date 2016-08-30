@@ -14,6 +14,6 @@ Just some intros:
 
 ### The talk covers:
 - [What a VCS is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Version-Control%3F)
-- [What Git is](https://github.com)
+- [What Git is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Git%3F)
 - [Using Git](https://github.com)
 - [Git <3 Github](https://github.com)
