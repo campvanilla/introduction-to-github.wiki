@@ -2,14 +2,15 @@ Here is the material from the talk ***An Introduction to Github*** at PESIT-BSC 
 
 Just some intros:
 
-- **Abinav Seelan**
- - Associate Web Developer at Saltside Technologies
- - Poke-maniac!
- - You can find me at [@abinavseelan](https://github.com/abinavseelan) 
+## Abinav Seelan
 
-- **Aditi Mohanty**
- - Associate Software Engineer
- - You can find me at [@rheaditi](https://github.com/rheaditi)
+- Associate Web Developer at Saltside Technologies
+- Poke-maniac!
+- You can find me at [@abinavseelan](https://github.com/abinavseelan) 
+
+## Aditi Mohanty
+- Associate Software Engineer
+- You can find me at [@rheaditi](https://github.com/rheaditi)
 
 
 ### The talk covers:
