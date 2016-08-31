@@ -10,7 +10,7 @@ You can find him at [@abinavseelan](https://github.com/abinavseelan)
 
 ### Aditi Mohanty
 
-She is an Associate Software Engineer at [Sabre Travel Tech](https://www.sabre.com/), one of the biggest players in the digital travel landscape. 
+She is an Associate Software Developer at [Sabre Travel Technologies](https://www.sabre.com/), one of the biggest players in the digital travel landscape. Weekends she's in hibernation mode. When not at work you'll find her in one of the volvos travelling 50 kms a day.
 
 You can find her at [@rheaditi](https://github.com/rheaditi)
 
