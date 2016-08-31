@@ -14,6 +14,8 @@ She is an Associate Software Engineer at [Sabre Travel Tech](https://www.sabre.c
 
 You can find her at [@rheaditi](https://github.com/rheaditi)
 
+We're the authors of [Votr](https://github.com/pinkhelium/votr) (Along with [Sandesh Gade](http://github.com/cyberbeast)), and the npm module [mail-tester](https://github.com/campvanilla/mail-tester/)
+
 
 ### The talk covers:
 - [What a VCS is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Version-Control%3F)
