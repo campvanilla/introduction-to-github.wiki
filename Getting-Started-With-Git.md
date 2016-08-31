@@ -425,16 +425,94 @@ Cool. To show you guys the power of VCS, we're going to purposely make a mistake
       int a = 5;
       int b = 6;
       int c = 7;
-      int answer;
 
       printf("The answer is: %d", answer);
  }
 ```
 
-We removed the entire arithmetic operation! Whoopsie!
+We removed the entire arithmetic operation! Whoopsie! And now we commit it to new snapshot. (Oh no!)
+
+```sh
+ $ git add .
+ $ git commit -m "Added some new functionality
+  [master bd10104] Added some new functionality
+  1 file changed, 2 deletions(-)
+```
+
+The list of snapshots is now
+
+```sh
+ $ git log
+
+ commit bd101040bd72234b55f3c8ed4690875b9dc3597a
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 21:37:59 2016 +0530
+ 
+     Added some new functionality 
+
+ commit 35dd5de0f9f3141d9f56142c4f8ee355e5a937a4
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:38:56 2016 +0530
+
+    Created an add-er
+
+ commit 8f0059f67e3af8c2f0a35716131a5b2a7bd2eafe
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:29:30 2016 +0530
+
+    Added initial files
+```
 
 Now we run the code and this happens.
 
 ```sh
- $ gcc 
+ $ gcc math.c
+   math.c:8:30: error: use of undeclared identifier 'answer'
+         printf("The answer is: %d", answer);
+                                    ^
+   1 error generated. 
+```
+
+
+Sh*t be going down! Now we're going use a VCS to fix this.
+
+We know that the last snapshot of the code worked perfectly. Let's move back to that snapshot. TO THE TIMEMACHINE (Aka Git)
+
+```sh 
+ $ git checkout 35dd5de0f9f3141d9f56142c4f8ee355e5a937a4
+```
+
+Now we've officially gone back in time! See for yourself. Try checking the git list of commits.
+
+```sh
+ $ git log
+
+ commit 35dd5de0f9f3141d9f56142c4f8ee355e5a937a4
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:38:56 2016 +0530
+
+    Created an add-er
+
+ commit 8f0059f67e3af8c2f0a35716131a5b2a7bd2eafe
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:29:30 2016 +0530 
+
+     Added initial files
+```
+
+As we can see, we moved back to a different snapshot in time. Now, when you check the contents of the `math.c` file, you'll notice that it's all back to the state it was at that point in time!
+
+```sh
+ $ cat math.c
+  #include <stdio.h>
+
+  int main() {
+         int a = 5;
+         int b = 6;
+         int c = 7;
+         int answer;
+
+         answer = a + b + c;
+         printf("The answer is: %d", answer);
+  }
 ```
