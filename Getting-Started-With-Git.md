@@ -197,7 +197,88 @@ This is because the file is now known by git as it's seen the file before in a p
 
 ```sh
  $ git add file1.txt
+
+ $ git status
+ On branch master
+ Changes to be committed:
+   (use "git reset HEAD <file>..." to unstage)
+
+        modified:   file1.txt
 ```
+
+Let's commit this to create a new snapshot! Let's use some shorthand stuff here. Our commit message is going to be short, so we can use the `-m` argument to add the message directly without having to go into `vim` to add the message
+
+```sh
+ $ git commit -m "This is the second commit."
+ [master 5539da8] This is the second commit.
+  1 file changed, 3 insertions(+), 1 deletion(-)
+```
+
+Using the `-m` argument we can easy add small commit messages. Notice that now git says that `1 file changed, 3 insertions(+), 1 deletion(-)`...which is on-point. Pretty cool eh?
+
+Now let's see all our commits
+
+```sh
+ $ git log
+ 
+ commit 5539da899619e74ab78b5912c776ae90bad31ed3
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:05:01 2016 +0530
+
+    This is the second commit.
+
+ commit 63a21a93491c66d3295e212c02113a14112c8f66
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 17:44:26 2016 +0530
+
+    Added a really helpful file!
+```
+
+Want to see what's in each snapshot? 
+
+```sh
+ $ git show 63a21a93491c66d3295e212c02113a14112c8f66
+
+ commit 63a21a93491c66d3295e212c02113a14112c8f66
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 17:44:26 2016 +0530
+
+    Added a really helpful file!
+
+ diff --git a/file1.txt b/file1.txt
+ new file mode 100644
+ index 0000000..b6ab9c0
+ --- /dev/null
+ +++ b/file1.txt
+ @@ -0,0 +1 @@
+ +Hello World
+```
+
+We have the commit SHA, the commit message, author, date and we also have the lines of code that we've added in that snapshot.
+
+```sh 
+ $ git show 5539da899619e74ab78b5912c776ae90bad31ed3
+
+ commit 5539da899619e74ab78b5912c776ae90bad31ed3
+ Author: Abinav Seelan <abinav.n.seelan@gmail.com>
+ Date:   Wed Aug 31 18:05:01 2016 +0530
+
+    This is the second commit.
+
+ diff --git a/file1.txt b/file1.txt
+ index b6ab9c0..9b6400a 100644
+ --- a/file1.txt
+ +++ b/file1.txt
+ @@ -1 +1,3 @@
+
+ +This is line 2
+ +This is line 3
+```
+
+Viewing the second commit gives us some more insight as to what snapshots hold. Lines starting with a `-` mean that that line was removed and ones starting with a `+` mean that that line was added. As we can see here, the lines `This is line 2` and `This is line 3` were added in this snapshot!
+
+
+
 
 
 
