@@ -1,6 +1,6 @@
 # Installation
 
-## Linux 
+### Linux 
 
 If you are on Ubuntu, you can just run the following commands to get the git package from the Ubuntu Package Repository
 
@@ -9,7 +9,7 @@ If you are on Ubuntu, you can just run the following commands to get the git pac
  $ sudo apt-get install git
 ```
 
-## Windows & OSX
+### Windows & OSX
 
 Visit [git-scm](https://git-scm.com/). Download. Install. 
 
@@ -30,7 +30,7 @@ Cool. Now that we have **git** on our systems, let's dive into some simple comma
 
 Ok. Let's talk about `commits` for a second. Git works on the concept of **snapshots**. If the history of file changes is a video then a snapshot is a screenshot taken anywhere from that video. `Committing` is the act of creating this snapshot. That's it! =)
 
-## Settings things up
+### Setting things up
 
 To start things off, let's create a folder to hold our files, shall we?
 
@@ -42,7 +42,7 @@ To start things off, let's create a folder to hold our files, shall we?
 
 Executing that will create a folder called `project_folder` in our home directory and move us into that folder.
 
-## Initialising a Git Repository
+### Initialising a Git Repository
 
 A **repository** is a place that holds all those snapshots we create of our files. To initialise this folder to be a repository we run the following
 
@@ -54,7 +54,7 @@ Once you run that, you'll notice that the folder now contains a `.git` folder. W
 
 And that's that...your folder is now a Git Repository. Woohoo!
 
-## Adding your first file
+### Adding your first file
 
 Let's create a file in your folder now and add some stuff to it.
 
