@@ -4,7 +4,7 @@ Just some intros:
 
 ## Abinav Seelan
 
-He is an Associate Web Engineer at [Saltside Technologies](http://www.saltside.se), helping build marketplaces for underserved markets. When not at work, you'd usually find him active on Github building something, playing around and testing designs with Sketch or curled up on bed playing Pokemon. 
+He is an Associate Web Engineer at [Saltside Technologies](http://www.saltside.se), helping build marketplaces for underserved markets. When not at work, you'd usually find him active on Github building something, playing around and testing designs with Sketch or curled up in bed playing Pokemon. 
 
 You can find him at [@abinavseelan](https://github.com/abinavseelan)
 
