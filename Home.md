@@ -16,7 +16,7 @@ You can find her at [@rheaditi](https://github.com/rheaditi)
 
 =================
 
-We're the authors of [Votr](https://github.com/pinkhelium/votr) (Along with [Sandesh Gade](http://github.com/cyberbeast)), and the npm module [mail-tester](https://github.com/campvanilla/mail-tester/)
+**Shameless Plug:** We're the authors of [Votr](https://github.com/pinkhelium/votr) (Along with [Sandesh Gade](http://github.com/cyberbeast)), and the npm module [mail-tester](https://github.com/campvanilla/mail-tester/)
 
 
 ### The talk covers:
