@@ -18,5 +18,5 @@ You can find her at [@rheaditi](https://github.com/rheaditi)
 ### The talk covers:
 - [What a VCS is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Version-Control%3F)
 - [What Git is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Git%3F)
-- [Using Git](https://github.com)
+- [Getting Started with Git](https://github.com/campvanilla/introduction-to-github/wiki/Getting-Started-With-Git)
 - [Git <3 Github](https://github.com)
