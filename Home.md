@@ -4,13 +4,13 @@ Just some intros:
 
 ## Abinav Seelan
 
-- Associate Web Developer at Saltside Technologies
-- Poke-maniac!
-- You can find me at [@abinavseelan](https://github.com/abinavseelan) 
+He is an Associate Web Engineer at [Saltside Technologies](http://www.saltside.se), helping build marketplaces for underserved markets. When not at work, you'd usually find him active on Github building something, playing around and testing designs with Sketch or curled up on bed playing Pokemon. 
+
+You can find him at [@abinavseelan](https://github.com/abinavseelan)
 
 ## Aditi Mohanty
-- Associate Software Engineer
-- You can find me at [@rheaditi](https://github.com/rheaditi)
+
+She is an Associate Software Engineer at [Sabre Travel Tech](https://www.sabre.com/), one of the biggest players in the digital travel landscape. 
 
 
 ### The talk covers:
