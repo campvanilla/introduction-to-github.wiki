@@ -12,6 +12,8 @@ You can find him at [@abinavseelan](https://github.com/abinavseelan)
 
 She is an Associate Software Engineer at [Sabre Travel Tech](https://www.sabre.com/), one of the biggest players in the digital travel landscape. 
 
+You can find her at [@rheaditi](https://github.com/rheaditi)
+
 
 ### The talk covers:
 - [What a VCS is](https://github.com/campvanilla/introduction-to-github/wiki/What-is-Version-Control%3F)
