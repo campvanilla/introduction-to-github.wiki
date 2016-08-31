@@ -2,13 +2,13 @@ Here is the material from the talk ***An Introduction to Github*** at PESIT-BSC 
 
 Just some intros:
 
-## Abinav Seelan
+### Abinav Seelan
 
 He is an Associate Web Engineer at [Saltside Technologies](http://www.saltside.se), helping build marketplaces for underserved markets. When not at work, you'd usually find him active on Github building something, playing around and testing designs with Sketch or curled up in bed playing Pokemon. 
 
 You can find him at [@abinavseelan](https://github.com/abinavseelan)
 
-## Aditi Mohanty
+### Aditi Mohanty
 
 She is an Associate Software Engineer at [Sabre Travel Tech](https://www.sabre.com/), one of the biggest players in the digital travel landscape. 
 
