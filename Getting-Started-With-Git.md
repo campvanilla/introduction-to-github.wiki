@@ -277,9 +277,164 @@ We have the commit SHA, the commit message, author, date and we also have the li
 
 Viewing the second commit gives us some more insight as to what snapshots hold. Lines starting with a `-` mean that that line was removed and ones starting with a `+` mean that that line was added. As we can see here, the lines `This is line 2` and `This is line 3` were added in this snapshot!
 
+Now go ahead...make some more commits!
 
 
+# Oopsie...I made a mistake!
 
+How about we work with some actual code to show you the power of VCS in jumping back between snapshots of your code. 
 
+Let's create a simple C program that has 5 integers and we perform some arithmetic operations on them.
 
+First we need to create a git directory
 
+```sh
+ $ mkdir mathStuff
+ $ cd mathStuff
+ $ git init
+ Initialized empty Git repository in /Users/abinavseelan/mathStuff/.git/
+```
+
+Cool. Let's create a the basic structure of our C file.
+
+```sh
+ #include <stdio.h>
+
+ int main() {
+
+ }
+```
+
+Now let's compile and run this. (Cause why not. =P)
+
+```sh
+ $ gcc math.c
+ $ ./a.out
+```
+
+As long as you don't see any error messages, everything went through fine. 
+
+Now let's create a git commit with this. First let's see what we have to commit
+
+```sh
+ $ git status
+ On branch master
+
+ Initial commit
+
+ Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+        a.out
+        math.c
+
+ nothing added to commit but untracked files present (use "git add" to track)
+```
+
+We see that the compiled file `a.out` is part of the files to be added. Now, `a.out` is something we don't need as every time we want to run this, we're going to compile and then execute. So how do we get git to ***ignore*** the file? 
+
+We can do this by adding a file called `.gitignore` to the project folder. 
+
+(Again, we're going to use the command line, but you can create this file using notepad if you want to)
+
+```sh
+ $ touch .gitignore
+ $ cat >> .gitignore
+ a.out
+```
+
+Doing this tells git to ignore a file called `a.out`. Let's see if that worked. 
+
+```sh
+ $ git status
+ On branch master
+
+ Initial commit
+
+ Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+         .gitignore
+         math.c
+ 
+ nothing added to commit but untracked files present (use "git add" to track)
+```
+
+And we that we've officially told git to ignore the file! =D
+
+Time to commit these files.
+
+```sh
+ $ git add .gitignore
+ $ git add math.c
+
+ $ git commit -m "Added initial files"
+ [master (root-commit) 8f0059f] Added initial files
+  2 files changed, 6 insertions(+)
+  create mode 100644 .gitignore
+  create mode 100644 math.c
+```
+
+Here, we added the files one-by-one. Sometimes, if we know that we want to add all the files in our directory, we can just use the short-hand 
+
+```sh 
+ $ git add .
+```
+
+Anyway, let's get coding! Let's add some variables to the code.
+
+```sh
+ #include <stdio.h>
+
+ int main () {
+    int a = 5;
+    int b = 6;
+    int c = 7;
+    int answer;
+
+    answer = a + b + c;
+    printf("The answer is: %d", answer);
+ }
+```
+
+Time to compile and test. 
+
+```sh
+ $ gcc math.c
+ $ ./a.out
+ The answer is: 18
+```
+
+Woot! Genius. 
+
+Now let's commit this to Git.
+
+```sh
+ $ git add .
+ $ git commit -m "Created an add-er"
+ [master 35dd5de] Created an add-er
+  1 file changed, 6 insertions(+)
+```
+
+Cool. To show you guys the power of VCS, we're going to purposely make a mistake to the code and commit it. (So don't think we're stupid. xD)
+
+```sh
+ #include <stdio.h>
+ 
+ int main() {
+      int a = 5;
+      int b = 6;
+      int c = 7;
+      int answer;
+
+      printf("The answer is: %d", answer);
+ }
+```
+
+We removed the entire arithmetic operation! Whoopsie!
+
+Now we run the code and this happens.
+
+```sh
+ $ gcc 
+```
