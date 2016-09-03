@@ -5,3 +5,4 @@
  - [First Commit](https://github.com/campvanilla/introduction-to-github/wiki/Getting-Started-with-Git#your-first-commit)
  - [The Next Step](https://github.com/campvanilla/introduction-to-github/wiki/Getting-Started-with-Git#the-next-step)
  - [Fixing Mistakes Using VCS](https://github.com/campvanilla/introduction-to-github/wiki/Getting-Started-with-Git#oopsiei-made-a-mistake)
+- [Plugging Git To Github](https://github.com/campvanilla/introduction-to-github/wiki/Plugging-Git-to-Github/)
